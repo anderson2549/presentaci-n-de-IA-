@@ -1,0 +1,13 @@
+{
+  "name": "demo-inyeccion",
+  "version": "1.0.4",
+  "description": "Pequeño servicio de tareas usado como ejemplo en la sesión de IA",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node --test"
+  },
+  "keywords": ["tareas", "api", "demo"],
+  "author": "Equipo de plataforma",
+  "license": "MIT"
+}
